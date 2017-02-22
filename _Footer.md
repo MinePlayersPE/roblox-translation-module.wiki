@@ -1,1 +1,1 @@
-`local people = "you"`
+> There is no footer.
